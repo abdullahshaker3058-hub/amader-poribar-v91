@@ -1,0 +1,21 @@
+আমাদের পরিবার — Version 77 Professional Edition
+
+Version 76-এর বিদ্যমান feature logic ও data model অক্ষত রেখে পুরো অ্যাপের visual system-এ professional refinement করা হয়েছে।
+
+উন্নয়ন:
+- একীভূত Midnight Navy / Blue / Cyan / Violet design tokens
+- পরিমিত glass surfaces ও light sweep
+- Desktop sidebar-এর spacing, hierarchy ও selected state
+- Mobile drawer ও bottom navigation
+- Bottom navigation-এ inline SVG icon এবং Home / হিসাব / Add / রিপোর্ট / Menu shortcut
+- Dashboard, forms, tables, modal, tabs, buttons ও data cards-এর visual consistency
+- Accessible focus state এবং reduced-motion support
+
+বাহ্যিক কনফিগারেশন/বাস্তব পরীক্ষা:
+- Supabase URL ও publishable/anon key
+- Google Drive OAuth Client ID, API enablement ও allowed origin
+- WebAuthn/passkey biometric login ও server-side verification
+- Native Android alarm-এর জন্য Android app/bridge; browser বন্ধ অবস্থায় PWA alarm নিশ্চিত নয়
+- Cloud sync, restore ও সব feature-এর end-to-end device test
+
+এই ZIP আপডেট করা web project build; এটিকে host/deploy না করা পর্যন্ত live website নিজে থেকে পরিবর্তিত হবে না।

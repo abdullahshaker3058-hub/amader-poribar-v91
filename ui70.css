@@ -1,0 +1,53 @@
+/* Version 70 — সূক্ষ্ম পালিশ: স্প্ল্যাশ, প্রগ্রেস বার, টাইপোগ্রাফি, নেভিগেশন */
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+::selection{background:#bfe5d8;color:#10302a}
+body{font-variant-numeric:tabular-nums;text-rendering:optimizeLegibility}
+h1,h2,h3{text-wrap:balance;letter-spacing:-.01em}
+p{text-wrap:pretty}
+img{transition:opacity .4s}
+
+/* স্প্ল্যাশ */
+.u70-splash{position:fixed;inset:0;z-index:99;background:#176b58;color:#fff;display:grid;place-items:center;transition:opacity .5s ease,visibility .5s}
+.u70-splash.out{opacity:0;visibility:hidden}
+.u70-sp{text-align:center;animation:u68Pop .7s cubic-bezier(.2,.8,.2,1) both}
+.u70-logo{width:74px;height:74px;margin:0 auto 14px;border-radius:24px;background:rgba(255,255,255,.14);display:grid;place-items:center;font-size:34px;animation:u70Beat 1.4s ease-in-out infinite}
+.u70-sp b{font-size:21px;font-weight:600}
+@keyframes u70Beat{0%,100%{transform:scale(1)}50%{transform:scale(1.09)}}
+
+/* পেজ বদলের প্রগ্রেস বার */
+.u70-bar{position:fixed;top:0;left:0;height:3px;width:0;background:#d7a94b;z-index:98;opacity:0;pointer-events:none}
+.u70-bar.go{opacity:1;width:78%;transition:width .35s cubic-bezier(.2,.8,.2,1)}
+.u70-bar.done{opacity:0;width:100%;transition:width .15s,opacity .35s .15s}
+
+/* হেডারে স্ক্রলের ছায়া */
+#app>.top{transition:box-shadow .3s,background-color .3s}
+html.u70-scrolled #app>.top{box-shadow:0 6px 20px rgba(16,24,40,.08)}
+
+/* উপরে যাওয়ার বোতাম */
+.u70-top{position:fixed;right:14px;bottom:calc(92px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;background:#176b58;color:#fff;display:grid;place-items:center;z-index:7;box-shadow:0 8px 22px rgba(16,24,40,.22);opacity:0;transform:translateY(14px) scale(.9);pointer-events:none;transition:opacity .3s,transform .3s cubic-bezier(.34,1.4,.64,1)}
+.u70-top.on{opacity:1;transform:none;pointer-events:auto}
+.u70-top svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:900px){.u70-top{bottom:28px}}
+
+/* শুভেচ্ছা চিপ */
+.u70-chip{display:inline-block;margin:2px 0 6px;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.2);font-size:12px;font-weight:600;animation:u68In .6s .2s both}
+
+/* নেভিগেশন: নিচের বার ও সক্রিয় বোতাম */
+.nav{padding-bottom:calc(7px + env(safe-area-inset-bottom,0px))!important}
+.nav button{transition:background-color .25s,color .25s,transform .18s!important}
+.nav button:active{transform:scale(.94)}
+.nav button.active{background:var(--u-soft,#e9f5f0)!important;color:var(--u-p,#176b58)!important;font-weight:700}
+
+/* টেবিল ও তালিকা */
+#app table{border-collapse:separate;border-spacing:0;width:100%;border:1px solid var(--u-line,#e3eaee);border-radius:14px;overflow:hidden}
+#app th{background:#f1f6f5;color:#40504c;font-weight:600;text-align:left}
+#app th,#app td{padding:10px 12px;border-bottom:1px solid var(--u-line,#e3eaee)}
+#app tr:last-child td{border-bottom:0}
+#app tbody tr{transition:background-color .2s}
+#app tbody tr:hover{background:#f6fbf9}
+
+/* ছোট বিবরণ */
+.small,.muted{color:var(--u-mute,#667085)}
+hr{border:0;border-top:1px solid var(--u-line,#e3eaee)}
+@media(prefers-reduced-motion:reduce){.u70-logo{animation:none}html{scroll-behavior:auto}}
+@media print{.u70-top,.u70-splash,.u70-bar{display:none!important}}

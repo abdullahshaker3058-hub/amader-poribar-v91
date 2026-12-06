@@ -1,0 +1,11 @@
+আমাদের পরিবার — Version 50
+
+পরিবর্তন:
+- ডেস্কটপে বাম পাশে স্থায়ী সাইডবার।
+- মোবাইলে বাম পাশে আইকনভিত্তিক কমপ্যাক্ট নেভিগেশন।
+- Settings এবং Account controls সাইডবারের নিচের অংশে।
+- Login/Recovery, Security, Admin Dashboard ও Update controls Settings বিভাগের ভিতরে রাখা হয়েছে।
+- হেডার থেকে Settings ও Logout-এর আলাদা বোতাম সরানো হয়েছে; Logout Settings-এর ভিতরে।
+- বিদ্যমান পেজ ID এবং show() রাউটার অক্ষুণ্ণ রাখার চেষ্টা করা হয়েছে।
+
+পরীক্ষা: HTML/JS syntax এবং ZIP integrity চেক করতে হবে; অনলাইন প্রকাশ করা হয়নি।

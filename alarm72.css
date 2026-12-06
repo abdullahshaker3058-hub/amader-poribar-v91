@@ -1,0 +1,85 @@
+/* Version 72 — ক্লক (ফোনের ক্লক অ্যাপের মতো গাঢ় নকশা) */
+.u72-panel{position:fixed;inset:0;z-index:75;background:#000;color:#fff;display:flex;flex-direction:column;animation:u68Sheet .35s cubic-bezier(.2,.8,.2,1) both;font-variant-numeric:tabular-nums}
+.u72-panel button{color:inherit}
+.u72-top{display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 0}
+.u72-top button{width:44px;height:44px;border-radius:50%;background:transparent;font-size:24px}
+.u72-top button:active{background:#222}
+.u72-h{font-size:34px;font-weight:400;margin:6px 22px 8px}
+.u72-main{flex:1;overflow:auto;padding:0 14px 110px;position:relative}
+.u72-status{text-align:center;font-size:26px;margin:18px 0 26px;color:#e8e8e8}
+.u72-card{display:flex;align-items:center;gap:10px;background:#242424;border-radius:28px;padding:18px 22px;margin-bottom:12px;animation:u68In .4s cubic-bezier(.2,.8,.2,1) both;transition:opacity .25s}
+.u72-card.off{opacity:.55}
+.u72-ct{flex:1;min-width:0;cursor:pointer}
+.u72-ct b{display:block;font-size:48px;font-weight:300;line-height:1.1}
+.u72-ct small{font-size:16px;margin-left:4px;font-weight:500}
+.u72-ct span{display:block;color:#9a9a9a;font-size:15px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.u72-sw{position:relative;width:62px;height:36px;flex:none}
+.u72-sw input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;z-index:2;cursor:pointer}
+.u72-sw i{position:absolute;inset:0;border-radius:18px;background:#4a4a4a;transition:background-color .25s}
+.u72-sw i:after{content:"";position:absolute;top:4px;left:4px;width:28px;height:28px;border-radius:50%;background:#eee;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.u72-sw input:checked+i{background:#2f7bff}
+.u72-sw input:checked+i:after{transform:translateX(26px)}
+.u72-empty{text-align:center;color:#8a8a8a;padding:30px 0}
+.u72-fab{position:fixed;right:22px;bottom:calc(92px + env(safe-area-inset-bottom,0px));width:62px;height:62px;border-radius:50%;background:#262626;color:#2f7bff!important;font-size:38px;line-height:1;box-shadow:0 8px 22px rgba(0,0,0,.5);transition:transform .2s}
+.u72-fab:active{transform:scale(.9) rotate(90deg)}
+
+.u72-nav{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);background:#0b0b0b;border-top:1px solid #1c1c1c;padding:8px 0 calc(8px + env(safe-area-inset-bottom,0px))}
+.u72-nav button{background:transparent;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;color:#777!important;padding:4px 0;transition:color .2s}
+.u72-nav button.on{color:#fff!important}
+.u72-nav svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.u72-mn{position:absolute;top:calc(56px + env(safe-area-inset-top,0px));right:14px;background:#262626;border-radius:18px;padding:6px;min-width:210px;z-index:5;animation:u68Pop .22s both}
+.u72-mn button{display:block;width:100%;text-align:left;background:transparent;padding:12px 14px;border-radius:12px;font-size:15px}
+.u72-mn button:active{background:#333}
+
+.u72-ov{position:absolute;inset:0;background:rgba(0,0,0,.6);display:grid;place-items:center;padding:16px;z-index:6;animation:u68Fade .2s both}
+.u72-md{background:#242424;border-radius:34px;padding:24px 20px 20px;width:100%;max-width:420px;max-height:92%;overflow:auto;animation:u68Pop .3s cubic-bezier(.2,.8,.2,1) both}
+.u72-md h3{margin:0;text-align:center;font-size:22px;font-weight:500}
+.u72-sb{text-align:center;color:#b5b5b5;font-size:15px;margin:6px 0 10px;min-height:22px}
+.u72-whs{position:relative;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;height:260px;-webkit-mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
+.u72-band{position:absolute;left:0;right:0;top:104px;height:52px;border-radius:14px;background:#303030;pointer-events:none}
+.u72-wh{position:relative;overflow-y:scroll;scroll-snap-type:y mandatory;padding:104px 0;scrollbar-width:none;text-align:center;overscroll-behavior:contain}
+.u72-wh::-webkit-scrollbar{display:none}
+.u72-wh div{height:52px;line-height:52px;font-size:34px;scroll-snap-align:center;color:#fff}
+.u72-wh.wa div{font-size:26px}
+.u72-fb{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.u72-fb>button{flex:1;min-width:110px}
+.u72-b1,.u72-b2,.u72-b3,.u72-del{border-radius:26px;padding:15px 12px;font-size:16px;font-weight:500;transition:transform .15s}
+.u72-b1{background:#2f7bff;color:#fff!important}
+.u72-b2,.u72-b3{background:#3d3d3d}
+.u72-del{width:100%;margin-top:10px;background:#3a1f1f;color:#ff8a8a!important}
+.u72-b1:active,.u72-b2:active,.u72-b3:active,.u72-del:active{transform:scale(.96)}
+.u72-adv label{display:flex;flex-direction:column;gap:6px;margin-top:14px;font-size:13px;color:#a8a8a8}
+.u72-adv label.u72-ck{flex-direction:row;align-items:center;gap:10px;color:#fff;font-size:15px}
+.u72-adv input[type=text],.u72-adv select{background:#333;color:#fff;border:0;border-radius:14px;padding:13px;font-size:15px}
+.u72-adv input[type=checkbox]{width:22px;height:22px;accent-color:#2f7bff}
+.u72-days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:14px}
+.u72-days button{padding:11px 0;border-radius:12px;background:#333;font-size:12px;transition:background-color .2s}
+.u72-days button.on{background:#2f7bff}
+
+.u72-wrap{display:grid;place-items:center;margin:6px 0 14px}.u72-an{width:min(62vw,260px)}
+.u72-dig{text-align:center;font-size:44px;font-weight:300}.u72-sub{text-align:center;color:#9a9a9a;margin:2px 0 18px}
+.u72-wt{font-size:26px;font-weight:300}.u72-x2{background:transparent;font-size:16px;color:#777!important;padding:8px}
+.u72-big2{text-align:center;font-size:64px;font-weight:300;margin:36px 0 26px}
+.u72-row{display:flex;gap:14px;justify-content:center;margin-bottom:18px}.u72-row button{flex:1;max-width:170px}
+.u72-lap{display:flex;justify-content:space-between;padding:12px 8px;border-bottom:1px solid #222;color:#cfcfcf}
+.u72-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:22px}
+.u72-chips button{background:#262626;padding:10px 16px;border-radius:999px;font-size:14px}
+.u72-cities{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+.u72-city{background:#333;padding:13px;border-radius:16px;font-size:15px;color:#fff}
+@media(prefers-reduced-motion:reduce){.u72-panel,.u72-md,.u72-card{animation:none}}
+@media print{.u72-panel,.u72-btn{display:none!important}}
+
+/* v73: সবুজ কার্ড, দ্রুত ঘুম, লেবেল, আওয়াজ */
+.u72-nb{background:#176b58;color:#fff;border-radius:26px;padding:20px 22px;margin:10px 0 14px;line-height:1.7;font-size:15px}
+.u72-nb b{font-size:30px;font-weight:600;margin:0 4px}.u72-nb span{color:#cfeee4}
+.u72-q{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;font-size:13px;color:#9a9a9a}
+.u72-q button{background:#262626;padding:9px 14px;border-radius:999px;font-size:14px;transition:transform .15s}
+.u72-q button:active{transform:scale(.94)}
+.u72-sl{width:100%;background:#262626;border-radius:22px;padding:15px;font-size:16px;font-weight:500;margin-bottom:14px;transition:transform .15s}
+.u72-sl:active{transform:scale(.97)}
+.u72-lp{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.u72-lp button{background:#333;padding:7px 13px;border-radius:999px;font-size:13px}
+.u72-adv input[type=range]{accent-color:#2f7bff;width:100%}
+
+/* v74: ফিরুন বোতাম */
+.u72-top .u72-back{width:48px;height:48px;background:#1e1e1e}
+.u72-back svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}

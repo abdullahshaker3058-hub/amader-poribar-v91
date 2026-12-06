@@ -1,0 +1,3 @@
+Version 70 — নতুন ফাইল: ui70.css, ui70.js
+আপলোড: index.html, sw.js, update.json, ui68.css/js, ui69.css/js, ui70.css/js
+স্প্ল্যাশ ঠিকমতো না চাইলে ui70.js-এর 'স্প্ল্যাশ' অংশ মুছে দিন।

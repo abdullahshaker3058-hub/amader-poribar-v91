@@ -1,0 +1,11 @@
+আমাদের পরিবার — Version 82: App Theme Control
+
+নতুন সুবিধা:
+- অ্যাপের নিজস্ব থিম: অটো / দিন (লাইট) / রাত (ডার্ক)।
+- অটো মোডে কম্পিউটার/ফোনের operating-system appearance অনুসরণ করবে।
+- দিন ও রাত মোডে অ্যাপের নিজস্ব রং ব্যবহার হবে; Chrome/OS theme পরিবর্তন হবে না।
+- থিম পছন্দ db.v38.theme-এ সংরক্ষিত হবে এবং পরেরবার অ্যাপ খুললেও থাকবে।
+- পুরোনো html.v38dark-এর filter:invert() আচরণ নিষ্ক্রিয় করা হয়েছে।
+- Settings-এ থিম নির্বাচন এবং Header-এ দ্রুত থিম মেনু যোগ হয়েছে।
+
+পরীক্ষার সীমা: ZIP ও JavaScript syntax যাচাই করা হবে; বাস্তব browser/OS appearance, সব screen এবং existing user data-তে end-to-end পরীক্ষা আলাদা করে করতে হবে।

@@ -1,0 +1,18 @@
+আমাদের পরিবার — Version 76
+Neon Glass UI Refresh
+
+যা পরিবর্তন হয়েছে:
+• Midnight Navy / Electric Cyan / Soft Violet ভিত্তিক একক ডিজাইন সিস্টেম।
+• হালকা animated grid ও একটি restrained light trail।
+• Glass-style cards, subtle borders ও controlled glow।
+• Login screen, forms, buttons, modal ও dashboard surfaces-এর dark theme।
+• মোবাইলে drawer menu ও bottom app navigation dock।
+• Alarm/Clock screen-কে একই রঙের থিমে আনা হয়েছে।
+• Reduced motion পছন্দকে সম্মান করা হয়েছে।
+• বিদ্যমান feature logic ও local data structure পরিবর্তন করা হয়নি।
+
+গুরুত্বপূর্ণ সীমাবদ্ধতা:
+• এটি UI/Navigation refresh; প্রতিটি পুরোনো ফিচারের runtime behavior সম্পূর্ণ end-to-end পরীক্ষা করা হয়নি।
+• Fingerprint/Passkey login এই সংস্করণে যোগ করা হয়নি; সেটির জন্য secure WebAuthn challenge ও HTTPS backend integration দরকার।
+• Alarm feature-এর বিদ্যমান implementation রাখা হয়েছে; browser/PWA বন্ধ বা device sleep অবস্থায় নির্ভরযোগ্য alarm-এর নিশ্চয়তা নেই। Native Android alarm integration আলাদা কাজ।
+• Cloud sync / Google Drive configuration আগের মতোই credentials ও backend setup-এর ওপর নির্ভরশীল।

@@ -1,0 +1,13 @@
+আমাদের পরিবার — Version 91 অটো-আপডেট গাইড
+
+এই ফোল্ডারে index.html, update.json এবং sw.js-এ Version 91 আছে। Service worker app shell cache করে, আর update checker update.json দেখে। HTTPS hosting-এ একই স্থায়ী URL-এ নতুন release প্রকাশ হলে ব্যবহারকারীরা নতুন app files পেতে পারে।
+
+প্রতি release-এ:
+1. index.html-এর app-version meta ও APP_VERSION বাড়ান।
+2. update.json-এর version, versionName, releasedAt এবং notes আপডেট করুন।
+3. sw.js-এ CACHE নাম নতুন version অনুযায়ী বদলান এবং SHELL তালিকায় নতুন asset যোগ করুন।
+4. index.html-এ ব্যবহৃত সব নতুন/পরিবর্তিত ফাইল একসঙ্গে প্রকাশ করুন।
+5. GitHub-এ main branch-এ push দিন; .github/workflows/deploy.yml স্বয়ংক্রিয়ভাবে GitHub Pages publish করবে।
+6. প্রকাশের পর অনলাইনে app খুলে Settings থেকে update check করুন।
+
+মনে রাখুন: auto-deploy চালু হলেও local Mac folder নিজে থেকে server-এ যায় না—নতুন ফাইল GitHub-এ push করতে হবে। Code update আর পরিবারের data sync আলাদা বিষয়।

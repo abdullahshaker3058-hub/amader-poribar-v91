@@ -1,0 +1,12 @@
+আমাদের পরিবার — Version 67
+
+নতুন: একই Admin অ্যাকাউন্টে লগইন করা ডিভাইসগুলোর মধ্যে Supabase Realtime sync client।
+
+সিঙ্ক চালু করতে করণীয়:
+১) supabase-config.js-এ নিজের Supabase Project URL ও anon/publishable key বসান। service_role key কখনো ব্যবহার করবেন না।
+২) Supabase SQL Editor-এ supabase-schema.sql-এর Version 67 অংশসহ সম্পূর্ণ schema প্রয়োগ করুন। এতে user_data টেবিল Realtime publication-এ যুক্ত হবে।
+৩) Supabase Authentication-এ নিজের Admin account তৈরি করুন এবং profiles টেবিলে role='admin' সেট করুন।
+৪) পুরো ফোল্ডার HTTPS hosting-এ deploy করুন।
+৫) মোবাইল ও কম্পিউটারে একই account দিয়ে লগইন করে পরীক্ষা করুন।
+
+গুরুত্বপূর্ণ: এই ZIP-এ আপনার Supabase URL/key নেই, তাই ZIP তৈরি করলেই live sync চালু হবে না। প্রথমবার দুই ডিভাইসের ডেটা আলাদা থাকলে আগে একটি ডিভাইসের ডেটা ব্যাকআপ নিয়ে সেটিকে authoritative data হিসেবে বেছে নিন। একই সময়ে দুই ডিভাইসে edit করলে last write wins হতে পারে; তাই একই record একসঙ্গে edit করবেন না।

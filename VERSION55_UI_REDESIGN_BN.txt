@@ -1,0 +1,7 @@
+Version 55 — MuslimBangla UI reference system applied to Amader Poribar
+
+- Kept the existing family app and its current feature/navigation handlers; no separate mobile or desktop app was created.
+- Desktop: persistent left navigation, clean header, constrained content area, green/white/light-gray palette, consistent cards and lists.
+- Mobile: one-column full-width layout with a fixed bottom navigation bar and safe-area padding; the same app content and feature handlers are used.
+- The reference is for layout and visual organization only. MuslimBangla-specific Islamic features are not copied into the family app.
+- Automated checks are not a substitute for real-browser and real-device testing. Supabase placeholders remain unconfigured and online authentication/cloud sync cannot work until the project credentials are configured.

@@ -1,0 +1,58 @@
+
+/* Version 75 — Mobile app experience polish */
+@media (max-width: 799px) {
+  :root { --m75-green:#126653; --m75-ink:#172a24; --m75-line:#e5eee9; }
+  html, body { width:100%; min-height:100%; overflow-x:hidden!important; background:#f4f8f6!important; }
+  body { -webkit-text-size-adjust:100%; overscroll-behavior-y:contain; }
+  #app { width:100vw!important; max-width:100vw!important; overflow-x:clip!important; }
+  #app>.top { box-shadow:0 3px 14px rgba(18,65,49,.07)!important; background:rgba(255,255,255,.97)!important; backdrop-filter:blur(14px); }
+  #app>.container.page { padding:12px 12px calc(28px + env(safe-area-inset-bottom))!important; }
+  #app .card, #app .dashPanel58, #app .dashQuickPanel58, #app .extraPanel57 {
+    box-shadow:0 3px 14px rgba(25,67,52,.045)!important;
+  }
+  #app button, #app a, #app input, #app select, #app textarea { -webkit-tap-highlight-color:transparent; }
+  #app button { min-height:40px; }
+  #app input, #app select, #app textarea {
+    max-width:100%!important; min-width:0!important; font-size:16px!important;
+    border-radius:12px!important; scroll-margin-top:80px;
+  }
+  #app textarea { min-height:92px; }
+  #app .modal { padding:0!important; align-items:flex-end!important; }
+  #app .modal>.card, #modal .card {
+    width:100%!important; max-width:100%!important; max-height:88dvh!important;
+    overflow-y:auto!important; border-radius:22px 22px 0 0!important;
+    padding-bottom:calc(18px + env(safe-area-inset-bottom))!important;
+  }
+  #app .modal .card button, #modal .card button { min-height:44px!important; }
+  #app .grid, #app .dashboardStats58, #app .dashboardQuick58,
+  #app .extraCards57, #app .extraForm57 { min-width:0!important; }
+  #app .grid > *, #app .dashboardStats58 > *, #app .dashboardQuick58 > *,
+  #app .extraCards57 > * { min-width:0!important; }
+  #app .section, #app .card, #app .item, #app .dashPanel58 { min-width:0!important; }
+  #app table { display:block!important; width:100%!important; max-width:100%!important; overflow-x:auto!important; -webkit-overflow-scrolling:touch; }
+  #app .navBackdrop { touch-action:pan-y; }
+  #app>.nav { overscroll-behavior:contain; }
+  #app>.nav button { text-align:left!important; }
+  #app .appMenuToggle { touch-action:manipulation; }
+  #app .topActions { flex-shrink:0!important; }
+  #app .dashWelcome58 { box-shadow:0 6px 18px rgba(19,75,56,.07)!important; }
+  #app .dashStat58 { overflow:hidden!important; }
+  #app .dashQuick58 { min-width:0!important; overflow-wrap:anywhere; }
+  #app .dashQuick58 b { display:block; max-width:100%; }
+  #app .sectionHeading { gap:8px!important; flex-wrap:wrap!important; }
+  #app .sectionHeading button, #app .sectionHeading .primary { flex:0 0 auto; }
+  #app .formRow, #app .formGrid { grid-template-columns:minmax(0,1fr)!important; }
+  #app .primary, #app .secondary, #app .danger { min-height:44px!important; }
+}
+@media (max-width:380px) {
+  #app>.top { padding-left:8px!important; padding-right:8px!important; gap:5px!important; }
+  #app>.top .brand { font-size:14px!important; }
+  #app .topActions { gap:3px!important; }
+  #app .ui56IconButton { width:32px!important; min-width:32px!important; }
+  #app>.container.page { padding-left:8px!important; padding-right:8px!important; }
+  #app .dashboardStats58 { gap:6px!important; }
+  #app .dashStat58 { padding:9px 7px!important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app *, #app *::before, #app *::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; }
+}

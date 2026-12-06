@@ -1,0 +1,33 @@
+/* Version 69 — টোস্ট, স্বাগত গাইড, PIN লক, টুলস মেনু */
+.u69-toasts{position:fixed;left:0;right:0;bottom:calc(86px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;gap:8px;z-index:60;pointer-events:none;padding:0 14px}
+.u69-toast{pointer-events:auto;max-width:460px;background:#182230;color:#fff;border-radius:14px;padding:11px 14px;display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.45;box-shadow:0 10px 30px rgba(16,24,40,.28);animation:u69Up .35s cubic-bezier(.34,1.4,.64,1) both}
+.u69-toast.out{animation:u69Down .3s ease both}
+.u69-tact{background:transparent;color:#8fe3c8;font-weight:700;padding:4px 6px;border-radius:8px}
+@keyframes u69Up{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes u69Down{to{opacity:0;transform:translateY(16px)}}
+.u69-confetti{position:fixed;inset:0;z-index:90;pointer-events:none}
+
+.u69-ob,.u69-lock{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(16,24,40,.55);backdrop-filter:blur(8px);animation:u68Fade .3s both}
+.u69-lock{background:#f3f7f8;z-index:95;backdrop-filter:none}
+.u69-obc,.u69-lc{background:#fff;color:#182230;border-radius:24px;padding:26px 22px;width:100%;max-width:380px;text-align:center;box-shadow:0 20px 60px rgba(16,24,40,.22);animation:u68Pop .45s cubic-bezier(.2,.8,.2,1) both}
+.u69-obc h2,.u69-lc h2{margin:12px 0 6px;font-size:20px}
+.u69-obc p{margin:0 0 16px;color:#667085;line-height:1.6}
+.u69-obi{width:62px;height:62px;border-radius:20px;background:#e9f5f0;color:#176b58;display:inline-grid;place-items:center;font-size:28px}
+.u69-dots{display:flex;justify-content:center;gap:7px;margin-bottom:18px}
+.u69-dots i{width:8px;height:8px;border-radius:50%;background:#d0d9dd;transition:all .3s}
+.u69-dots i.on{width:22px;border-radius:5px;background:#176b58}
+.u69-obb{display:flex;gap:10px;justify-content:center}
+
+.u69-pd{display:flex;justify-content:center;gap:14px;margin:14px 0 20px}
+.u69-pd i{width:14px;height:14px;border-radius:50%;border:2px solid #176b58;transition:background-color .15s,transform .15s}
+.u69-pd i.on{background:#176b58;transform:scale(1.15)}
+.u69-keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.u69-key{height:56px;border-radius:16px;background:#f3f7f8;color:#182230;font-size:22px;font-weight:600;transition:transform .12s,background-color .2s}
+.u69-key:active{transform:scale(.93);background:#e9f5f0}
+.u69-lc.shake{animation:u69Shake .45s}
+@keyframes u69Shake{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+
+.u69-menu{position:fixed;top:62px;right:12px;z-index:70;background:#fff;border:1px solid #e3eaee;border-radius:16px;padding:6px;min-width:220px;box-shadow:0 14px 40px rgba(16,24,40,.18);animation:u68Pop .25s cubic-bezier(.2,.8,.2,1) both}
+.u69-menu[hidden]{display:none}
+.u69-menu button{display:block;width:100%;text-align:left;background:transparent;color:#182230;padding:11px 12px;border-radius:10px;font-size:14px}
+.u69-menu button:hover{background:#e9f5f0}

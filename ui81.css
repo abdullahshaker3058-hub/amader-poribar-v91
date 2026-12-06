@@ -1,0 +1,13 @@
+/* v81 — design tokens, chart, toast feedback */
+:root{--ap-bg:#071629;--ap-bg2:#0D2239;--ap-green:#159B75;--ap-emerald:#24C99A;--ap-cyan:#43CDE5;--ap-blue:#4389E8;--ap-violet:#8C78E8;--ap-text:#F5F8FC;--ap-muted:#9DAFC2;--ap-card:#102B45;--ap-border:rgba(150,190,220,.18)}
+.ap81Chart svg{width:100%;height:auto;display:block}
+.ap81Bar.in{fill:#24C99A}.ap81Bar.out{fill:#E8634F}
+.ap81Lbl{font-size:10px;fill:currentColor;opacity:.7}
+.ap81Legend{display:flex;gap:14px;font-size:12px;margin-top:6px}
+.ap81Legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:#24C99A}
+.ap81Legend span.out:before{background:#E8634F}
+#ap81Toasts{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:9999;display:flex;flex-direction:column;gap:8px;width:min(92vw,420px);pointer-events:none}
+.ap81Toast{pointer-events:auto;padding:12px 16px;border-radius:14px;background:var(--ap-card);color:var(--ap-text);border:1px solid var(--ap-border);box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:14px;line-height:1.5;animation:ap81In .22s ease}
+.ap81Toast.ok{border-color:#24C99A}.ap81Toast.err{border-color:#E8634F}
+@keyframes ap81In{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ap81Toast{animation:none}}

@@ -1,0 +1,71 @@
+/* v90 নতুন ড্যাশবোর্ড ডিজাইন */
+:root{--d-ink:#0f1b2d;--d-mut:#64748b;--d-card:rgba(255,255,255,.86);--d-line:rgba(148,163,184,.25)}
+#app .dashWelcome58{min-height:170px!important;padding:30px 34px!important;border:0!important;border-radius:28px!important;color:#fff!important;background:radial-gradient(500px 220px at 90% 0,rgba(167,139,250,.55),transparent 70%),radial-gradient(420px 220px at 0 100%,rgba(45,212,191,.45),transparent 70%),linear-gradient(135deg,#0b3b4a,#134e6f 50%,#3b2f8f)!important;box-shadow:0 28px 60px -26px rgba(30,41,120,.7)!important}
+#app .dashWelcome58:after{opacity:.12!important}
+#app .dashWelcome58 h2{font-size:clamp(22px,3vw,32px)!important;font-weight:900!important;letter-spacing:-.01em;margin:4px 0 8px!important}
+#app .dashEyebrow58{display:inline-block;padding:4px 12px;border-radius:99px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);font-size:11px!important;letter-spacing:.18em;font-weight:800}
+#app .dashWelcomeActions58 button,#app .dashWelcomeActions58 a{border-radius:14px!important;background:rgba(255,255,255,.16)!important;color:#fff!important;border:1px solid rgba(255,255,255,.35)!important;backdrop-filter:blur(10px);font-weight:800}
+#app .dashboardStats58{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))!important;gap:14px!important;margin:18px 0!important}
+#app .dashStat58{position:relative;display:flex!important;align-items:center;gap:14px;padding:18px!important;border-radius:22px!important;background:var(--d-card)!important;border:1px solid var(--d-line)!important;box-shadow:0 14px 34px -20px rgba(30,41,90,.35)!important;overflow:hidden}
+#app .dashStat58:before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:linear-gradient(#0f766e,#6d5ac6)}
+#app .dashStat58:hover{transform:translateY(-4px);box-shadow:0 24px 44px -20px rgba(30,41,90,.45)!important}
+#app .dashStatIcon58{width:50px!important;height:50px!important;display:grid!important;place-items:center;border-radius:16px!important;font-size:22px!important;background:linear-gradient(135deg,#ccfbf1,#ede9fe)!important}
+#app .dashStatLabel58{color:var(--d-mut)!important;font-size:12.5px!important;font-weight:700}
+#app .dashStatValue58{color:var(--d-ink)!important;font-size:clamp(17px,2vw,24px)!important;font-weight:900!important}
+#app .dashboardQuick58{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(135px,1fr))!important;gap:12px!important;margin-bottom:18px!important}
+#app .dashQuick58{display:flex!important;flex-direction:column;align-items:center;gap:8px;padding:16px 10px!important;text-align:center;border-radius:20px!important;background:var(--d-card)!important;border:1px solid var(--d-line)!important;font-weight:800;color:var(--d-ink)!important;box-shadow:0 10px 26px -18px rgba(30,41,90,.4)!important;cursor:pointer}
+#app .dashQuick58:hover{background:linear-gradient(135deg,#0f766e,#2563eb 55%,#6d5ac6)!important;color:#fff!important;transform:translateY(-5px)}
+#app .dashQuickIcon58{width:46px;height:46px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(135deg,#ecfeff,#f3e8ff);font-size:22px}
+#app .dashboardLower58{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))!important;gap:16px!important}
+#app .dashPanel58{border-radius:24px!important;padding:20px!important;background:var(--d-card)!important;border:1px solid var(--d-line)!important;box-shadow:0 16px 40px -24px rgba(30,41,90,.4)!important}
+#app .dashPanelHead58 h3{font-weight:900!important;color:var(--d-ink)!important}
+#app .dashEventRow58,#app .dashActivityCopy58{border-radius:14px}
+/* ব্যাকআপ কার্ড */
+.b89card{border-radius:26px!important;background:linear-gradient(160deg,#fff,#f1f5ff)!important;border:1px solid #dbe4ff!important}
+.b89slots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.b89slot{display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 8px;border-radius:18px;background:#fff7e6;border:1.5px dashed #f5c26b;text-align:center}
+.b89slot span{font-size:26px}.b89slot em{font-style:normal;font-size:12.5px;font-weight:800;color:#b54708}.b89slot small{color:#64748b}
+.b89slot.done{background:linear-gradient(135deg,#ecfdf3,#f0fdfa);border:1.5px solid #86efac}.b89slot.done em{color:#067647}
+@media(max-width:600px){#app .dashWelcome58{padding:22px 20px!important;border-radius:22px!important}#app .dashboardStats58{grid-template-columns:1fr 1fr!important;gap:10px!important}#app .dashStat58{padding:14px!important;gap:10px}#app .dashStatIcon58{width:40px!important;height:40px!important;font-size:18px!important}}
+/* অফলাইন স্ট্যাটাস পিল */
+.pro90pill{position:fixed;left:14px;bottom:14px;z-index:9990;display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);box-shadow:0 10px 28px -10px rgba(30,41,90,.45);font-size:12.5px;color:#0f1b2d;border:1px solid #e2e8f0}
+.pro90pill i{width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.2)}
+.pro90pill.off i{background:#dc2626;box-shadow:0 0 0 4px rgba(220,38,38,.2)}.pro90pill small{color:#64748b}
+@media(max-width:600px){.pro90pill{bottom:76px;left:10px;padding:6px 11px}.pro90pill small{display:none}}
+/* v90.3 হিরো ও কার্ড গ্রিড ঠিক */
+#app .dashWelcomeCopy58,#app .dashWelcomeActions58{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:0!important;outline:0!important}
+#app .dashWelcomeActions58{display:flex;gap:10px;flex-wrap:wrap}
+#app .dashboardStats58{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))!important}
+#app .dashStat58{min-width:0}
+/* অ্যাপের ভেতরের পিছনে/হোম বাটন লুকানো — ডিভাইসের ব্যাক বাটন ব্যবহার হবে */
+.sectionBack,button[onclick="goBack()"]{display:none!important}
+
+/* রিপোর্ট: মাসভিত্তিক আয়-খরচ গ্রাফ */
+.mc90wrap{overflow-x:auto;padding:6px 2px 10px}
+.mc90{display:flex;gap:10px;min-width:640px}
+.mc90col{flex:1;min-width:48px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11.5px}
+.mc90bars{height:150px;width:100%;display:flex;align-items:flex-end;justify-content:center;gap:4px;border-bottom:2px solid #e2e8f0}
+.mc90bars i{display:block;width:40%;max-width:20px;min-height:2px;border-radius:6px 6px 0 0}
+.mc90bars .in,.mc90leg .i{background:#22c55e;color:#16a34a}.mc90bars .out{background:#ef4444}.mc90leg .o{color:#ef4444}
+.mc90col b{color:#0f1b2d;font-size:12.5px}.mc90col small.o{color:#dc2626;font-weight:700}.mc90col small.i{color:#16a34a;font-weight:700}
+.mc90leg{display:flex;gap:16px;justify-content:center;font-weight:800;font-size:13px}.mc90leg .i{background:none}
+/* স্বাস্থ্য গাইড */
+.hg90{max-width:860px;margin:0 auto}.hg90-head h2{margin:0 0 4px;color:#0f1b2d}.hg90-head p{margin:0 0 12px;color:#64748b}
+.hg90-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.hg90-tabs button{padding:14px;border-radius:16px;border:2px solid #e2e8f0;background:#fff;font:800 15px inherit;font-family:inherit;color:#0f1b2d;cursor:pointer}
+.hg90-tabs button.on{background:linear-gradient(135deg,#0f766e,#2563eb);color:#fff;border-color:transparent}
+.hg90-mem{margin-bottom:10px;font-size:13.5px}.hg90-mem button{margin:3px 4px 0 0;padding:6px 12px;border-radius:99px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;font-weight:700;cursor:pointer}
+.hg90-ages{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px}
+.hg90-ages button{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 14px;border-radius:14px;border:1.5px solid #e2e8f0;background:#fff;cursor:pointer;font-family:inherit;color:#0f1b2d}
+.hg90-ages button small{color:#64748b;font-size:11.5px}.hg90-ages button.on{background:#ecfdf5;border-color:#10b981}
+.hg90-sum{padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#ecfeff,#f5f3ff);color:#0f1b2d;margin:4px 0 10px;line-height:1.7}
+.hg90-q{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:14px;border:1.5px solid #e2e8f0;margin-bottom:10px;font:inherit}
+.hg90-sec{background:#fff;border:1px solid #e2e8f0;border-radius:16px;margin-bottom:10px;overflow:hidden}
+.hg90-sec summary{padding:14px 16px;font-weight:900;cursor:pointer;color:#0f1b2d;list-style:none}.hg90-sec summary::-webkit-details-marker{display:none}
+.hg90-sec summary span{font-size:20px;margin-right:6px}.hg90-sec[open] summary{background:#f8fafc;border-bottom:1px solid #eef2f7}
+.hg90-sec ul{margin:0;padding:12px 18px 14px 34px;line-height:1.85;color:#1f2937}.hg90-sec li{margin-bottom:4px}
+.hg90-note{margin:14px 0 24px;padding:12px 14px;border-radius:14px;background:#fff7ed;color:#9a3412;font-size:13px;line-height:1.7}
+.hg90-card{display:flex;align-items:center;gap:12px;padding:14px 16px;margin:0 0 14px;border-radius:20px;background:linear-gradient(135deg,#0f766e,#2563eb 60%,#6d5ac6);color:#fff;cursor:pointer;box-shadow:0 14px 30px -16px rgba(37,99,235,.7)}
+.hg90-card>span{font-size:28px}.hg90-card div{flex:1;display:flex;flex-direction:column}.hg90-card small{opacity:.9}
+.hg90-card button{border:0;border-radius:12px;padding:9px 14px;background:rgba(255,255,255,.2);color:#fff;font-weight:800;font-family:inherit}
+@media(max-width:900px){.hg90{padding-top:30px}}

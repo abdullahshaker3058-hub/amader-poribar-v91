@@ -1,0 +1,12 @@
+আমাদের পরিবার — Google Drive Backup সেটআপ (Version 61)
+
+১) Google Cloud Console খুলুন: https://console.cloud.google.com/
+২) একটি Project তৈরি/নির্বাচন করে Google Drive API Enable করুন।
+৩) Google Auth Platform / OAuth consent screen সেটআপ করুন। টেস্টিং অবস্থায় নিজের Google account-কে Test user হিসেবে যোগ করুন।
+৪) Credentials → Create Credentials → OAuth client ID → Web application নির্বাচন করুন।
+৫) Authorized JavaScript origins-এ আপনার ওয়েবসাইটের origin যোগ করুন (যেমন https://your-site.netlify.app)। লোকাল টেস্টে http://localhost:PORT যোগ করতে পারেন। file:// দিয়ে OAuth কাজ করবে না।
+৬) তৈরি হওয়া Client ID কপি করে সফটওয়্যারের Settings → Google Drive Backup-এ পেস্ট করে সংরক্ষণ করুন। Client Secret কখনো এই HTML-এ বসাবেন না।
+৭) Google Drive সংযুক্ত করুন, Google অনুমতি দিন, তারপর “এখনই ব্যাকআপ” চাপুন।
+৮) Restore করার আগে বর্তমান ডেটার আলাদা JSON ব্যাকআপ ডাউনলোড করুন। Restore বর্তমান ব্রাউজারের ডেটা বদলে দেবে।
+
+সীমাবদ্ধতা: ব্রাউজার বন্ধ থাকলে ওয়েব অ্যাপ ব্যাকগ্রাউন্ডে সবসময় ব্যাকআপ নিতে পারে না। ডেটা পরিবর্তনের পর/অ্যাপ খোলা অবস্থায় চেষ্টা করে। এই সংস্করণে ব্যাকআপ JSON-এ পারিবারিক তথ্য থাকতে পারে; Drive account নিরাপদ রাখুন। OAuth Consent/Google verification-এর ধাপ Google-এর বর্তমান কনসোল UI অনুযায়ী কিছুটা ভিন্ন হতে পারে।

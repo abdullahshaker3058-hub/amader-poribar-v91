@@ -1,0 +1,7 @@
+Version 54 — Responsive UI audit fixes
+
+- Mobile layout uses full viewport width without a narrow icon-only sidebar.
+- Bottom navigation stays above the phone safe-area.
+- Desktop retains the left sidebar and main content grid.
+- Cards, grids, forms, tables, images and dialogs receive overflow safeguards.
+- This package has static checks; real-device visual testing is still recommended before production.

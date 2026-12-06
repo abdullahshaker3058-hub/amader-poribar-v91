@@ -1,0 +1,24 @@
+/* v86 জীবন-সহায়ক — work85.css-এর w85-* ক্লাসের সাথে কাজ করে */
+#app .l86-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
+@media (min-width:640px){#app .l86-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#app .l86-tile{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;padding:14px;min-height:96px;border:1px solid var(--ap82-line,#dce5eb);border-radius:16px;background:var(--ap82-surface,#fff);color:var(--ap82-ink,#172b3b);cursor:pointer;font:inherit}
+#app .l86-tile b{font-size:15px}
+#app .l86-tile small{color:var(--ap82-muted,#637789);font-size:12px}
+#app .l86-ic{font-size:26px;line-height:1}
+#app .l86-img{max-width:100%;max-height:140px;border-radius:10px;margin-top:6px;cursor:zoom-in;border:1px solid var(--ap82-line,#dce5eb);background:var(--ap82-surface2,#f4f7fa)}
+.l86-zoom{position:fixed;inset:0;z-index:2147482000;background:rgba(0,0,0,.88);display:grid;place-items:center;padding:12px;cursor:zoom-out}
+.l86-zoom img{max-width:100%;max-height:100%;border-radius:8px}
+#app .w85-chip{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:var(--ap82-surface2,#f4f7fa);color:var(--ap82-muted,#637789);border:1px solid var(--ap82-line,#dce5eb)}
+#app .w85-btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 13px;border-radius:10px;border:1px solid var(--ap82-line,#dce5eb);background:var(--ap82-surface2,#f4f7fa);color:var(--ap82-ink,#172b3b);cursor:pointer;font-size:14px}
+#app .l86-dots{display:flex;gap:6px;margin:8px 0}
+#app .l86-dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--ap82-line,#dce5eb);display:inline-block}
+#app .l86-dot.on{background:var(--ap82-green,#14866d);border-color:var(--ap82-green,#14866d)}
+#app .l86-info ul,#app .l86-info ol{margin:8px 0;padding-left:20px;line-height:1.7}
+#app .l86-info p{margin:8px 0;color:var(--ap82-muted,#637789);font-size:13px}
+.l86-lock{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;background:#0b1a2b;color:#fff;padding:16px}
+.l86-lockbox{width:min(92vw,340px);text-align:center;display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.l86-lockbox h2{margin:0}
+.l86-lockbox p{margin:0;color:#a4b6c8;font-size:14px;min-height:18px}
+.l86-lockbox input{min-height:48px;border-radius:12px;border:1px solid #2c4a68;background:#102b45;color:#fff;text-align:center;font-size:22px;letter-spacing:.3em}
+.l86-lockbox button{min-height:46px;border-radius:12px;border:0;background:#1e9c82;color:#fff;font-size:16px;cursor:pointer}
+.l86-lockbox #l86lerr{color:#ff9a9a}

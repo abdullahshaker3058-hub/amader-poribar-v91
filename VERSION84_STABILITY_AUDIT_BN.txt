@@ -1,0 +1,39 @@
+আমাদের পরিবার — Version 84
+Stability Audit & Fix Report
+তারিখ: 29 November 2026
+
+পরীক্ষিত প্যাকেজ: Version 83 ZIP (67 files)
+
+যাচাই করে পাওয়া ও সংশোধিত সমস্যা:
+1. index.html-এর app-version meta 77.0.0 ছিল, কিন্তু runtime APP_VERSION 83.0.0। Meta version 84.0.0 করা হয়েছে।
+2. update.json-এর versionName/name Version 83/81-এর সঙ্গে অসামঞ্জস্যপূর্ণ ছিল। Version 84 metadata-তে এক করা হয়েছে।
+3. Service Worker cache key এবং update code-এর cache cleanup key-এর naming mismatch ছিল। দুটিকে amader-poribar-v84 করা হয়েছে।
+4. Health profile-এ member-এর stable ID না থাকলে নাম দিয়ে profile key তৈরি হচ্ছিল; একই নামের দুই সদস্যের ক্ষেত্রে তথ্য মিশে যেতে পারত। এখন member ID migration যোগ হয়েছে এবং আগের নাম-ভিত্তিক health profile থাকলে তা নতুন ID-তে স্থানান্তর করা হয়।
+
+যাচাইয়ের ফল:
+- ZIP integrity test: pass
+- JavaScript syntax: সব external JS এবং 34টি script tag-এর inline script parse pass
+- CSS local asset references: missing file পাওয়া যায়নি
+- HTML static local asset references: template placeholder বাদে missing file পাওয়া যায়নি
+- Inline event handler scan: literal handler-এ undeclared root function call পাওয়া যায়নি
+
+গুরুত্বপূর্ণভাবে শনাক্ত কিন্তু শুধু ZIP থেকে সম্পূর্ণভাবে ঠিক করা সম্ভব নয়:
+1. supabase-config.js-এ YOUR_PROJECT_REF এবং YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY placeholder আছে। তাই online login, cloud sync এবং একাধিক ডিভাইসে একই ডেটা দেখা যাবে না যতক্ষণ Supabase project/schema/RLS configure করা না হয়।
+2. README/DEPLOYMENT অনুযায়ী username/password login browser-local prototype; production-grade secure server authentication নয়।
+3. Service worker, automatic update ও PWA offline cache চালাতে HTTPS hosting (বা localhost) দরকার। file:// থেকে এসব কাজ করবে না।
+4. Alarm/notification browser permission, supported browser এবং installed/hosted PWA context-এর ওপর নির্ভরশীল।
+5. বাংলা জন্মতারিখ auto-conversion এবং WHO child growth percentile engine Version 83-তে এখনও সম্পূর্ণ implement করা নেই।
+6. এই execution environment-এ Chromium runtime interaction test চালানো যায়নি; headless browser process environment-এ crash/timeout করেছে। তাই প্রতিটি UI button-এর end-to-end কাজ সফল বলে দাবি করা হচ্ছে না।
+
+প্রস্তাবিত বাস্তব পরীক্ষার তালিকা:
+- Login/logout, member/family CRUD
+- হিসাব: add/edit/delete/restore, filters, reports, PDF/CSV
+- Backup export/import/restore
+- Calendar, diary, tasks, reminders, alarms
+- Islamic external links and search
+- Health profile add/edit, DOB, height conversion, weight history
+- Mobile drawer, desktop navigation, refresh/back button
+- Hosted HTTPS deployment, service-worker update, offline/online
+- Supabase auth, RLS and realtime sync on two separate devices
+
+কোনো বিদ্যমান collection বা member data delete করা হয়নি।
